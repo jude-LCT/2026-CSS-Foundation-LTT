@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Sofia&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap");
+/* text color #ffb703 */
+
+* {
+  background-color: black;
+  box-sizing: border-box;
+  font-family: "Montserraat", sans-serif;
+  color: gray;
+  word-spacing: 5px;
+  letter-spacing: normal;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+body > h1 {
+  font-family: "Syne", sans-serif;
+  font-size: 5rem;
+  font-weight: 800;
+  font-style: normal;
+  color: #ffb703;
+  margin: 50px;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+header > nav > ul {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  width: 100%;
+  list-style: none;
+}
+header > nav > ul li a {
+  text-decoration: none;
+  font-family: "Lucida Sans", "Lucida Sans Regular";
+  font-size: 2em;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: white;
+}
+.welcome,
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px 20px;
+}
+.welcome > h2 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 2rem;
+  color: #ffb703;
+}
+.welcome > p {
+  color: gray;
+  font-size: 1rem;
+}
+.welcome > p > strong {
+  color: white;
+  font-size: 1.2rem;
+}
+
+/*  info section*/
+.info {
+  border: solid white 2px;
+  margin-bottom: 20px;
+}
+.info > h2 {
+  font-size: 2rem;
+  color: gray;
+}
+.info > p {
+  max-width: 80%;
+  padding: 20px;
+  color: gray;
+  font-size: 1.5rem;
+}
+.info > p strong {
+  color: white;
+}
+.info > p > em {
+  color: #ffb703;
+}
+/* List Start */
+.list1 {
+  border: solid white 2px;
+}
+.list1 > .listSection1 {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px 20px;
+}
+.list1 > .listSection1 h3 {
+  font-size: 2rem;
+  color: gray;
+}
+.list1 > .listSection1 p {
+  max-width: 80%;
+  padding: 20px;
+  font-size: 1.5rem;
+}
+.list1 > .listSection1 p strong {
+  color: white;
+}
+.list1 > .listSection1 p em {
+  color: #ffb703;
+}

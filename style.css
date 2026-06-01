@@ -1,0 +1,213 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+@import url("https://fonts.googleapis.com/css2?family=Sofia&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Syne:wght@400..800&display=swap");
+
+* {
+  background-color: black;
+  box-sizing: border-box;
+  font-family: "Montserraat", sans-serif;
+  color: gray;
+  word-spacing: 5px;
+  letter-spacing: normal;
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+/* Header 1  */
+.header1 {
+  width: 100%;
+  margin-bottom: 100px;
+}
+.header1 > h1 {
+  font-family: "Syne", sans-serif;
+  font-size: 5rem;
+  font-weight: 800;
+  font-style: normal;
+  color: #ffb703;
+  margin: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  width: 100%;
+  list-style: none;
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-family: "Lucida Sans", "Lucida Sans Regular";
+  font-size: 1.5em;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: white;
+}
+nav ul li a:hover {
+  color: #ffb703;
+}
+
+/* END OF HEADER 1  */
+.header2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  height: 100px;
+}
+.header2 > h2 {
+  font-size: 2em;
+}
+.max-width {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: solid #ffb703 2px;
+  flex-wrap: wrap;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.min-width {
+  width: 80%;
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card1,
+.card2 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 80%;
+  height: 50%;
+}
+.card2 h3 {
+  font-size: 1.5em;
+  color: white;
+}
+.firstParagraph,
+.secondParagraph,
+.thirdParagraph,
+.forthParagraph {
+  font-size: 1.5em;
+  line-height: 1.2em;
+  padding: 10px;
+}
+.firstParagraph span a {
+  color: white;
+  text-decoration: none;
+}
+.thirdParagraph strong {
+  color: white;
+}
+/* Main parts  */
+.min-width > #card1,
+#card2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card1 > .mainParts1 {
+  font-size: 1.5em;
+  line-height: 1.2em;
+}
+.card1 ol li,
+.mainParts2 {
+  font-size: 1.5em;
+  line-height: 1.2em;
+}
+
+.card1 .mainParts2 a {
+  color: white;
+  text-decoration: none;
+}
+/* card 2 */
+.card2 > .mainParts3,
+.mainParts4,
+ul li {
+  font-size: 1.5em;
+  line-height: 1.2em;
+}
+#Newsletter {
+  width: 100%;
+  height: auto;
+}
+#Newsletter > #min-newsletter h3 {
+  font-size: 1.5em;
+  line-height: 1.2em;
+  text-align: center;
+  width: 500px;
+  height: 10vh;
+}
+#Newsletter #min-newsletter {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+}
+#min-newsletter form {
+  width: 100%;
+  height: 20vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+#min-newsletter form input {
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: solid white;
+}
+#min-newsletter form input:hover {
+  color: gray;
+  border: solid #ffb703;
+}
+#Related {
+  width: 100%;
+  height: auto;
+  display: flex;
+}
+#realated aside {
+  display: flex;
+  flex-direction: column;
+}
+/* #Related > #related ul {
+  width: 100%;
+} */
+#Related > #related > aside {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#related > aside h4 {
+  font-size: 1.5em;
+}
+#related > aside ul li a {
+  text-decoration: none;
+  color: white;
+}
+#related > aside ul li a:hover {
+  text-decoration: underline;
+  color: gray;
+  font-family: "Sophia";
+}
+footer {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+  height: 40px;
+  color: #ffb703;
+  font-size: 1em;
+  font-weight: 700;
+}
